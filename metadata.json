@@ -1,0 +1,6 @@
+{
+  "name": "StayFinder",
+  "description": "A premium Jetpack Compose accommodation finder app integrating short-term and long-term stay listings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
